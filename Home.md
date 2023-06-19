@@ -8,7 +8,7 @@ The goal of SOAR is to build an AR prototype that enhances the driving experienc
 
 This Wiki provides a high-level overview of our project. You can use the sidebar to navigate our project development and documentation.
 
-You can also find our bios and contact information at this [link](https://github.com/cs210/2023-Mercedes1/wiki/Meet-the-Team!)! 
+You can also find our bios and contact information at this [link](https://github.com/antqin/SOAR/wiki/Meet-the-Team!)! 
 
 ## [Final Presentation](https://docs.google.com/presentation/d/1Uc-phUsSDyv6XElwgj79kFO29rBRaRd7Xf-kbK6-wIM/edit)
 
